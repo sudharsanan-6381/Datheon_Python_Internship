@@ -95,3 +95,5 @@ This project demonstrates data cleaning, data transformation, star schema modeli
 
 ## ⭐ Skills Demonstrated
 Power BI | DAX | Power Query | Data Modeling | Data Visualization | Business Intelligence
+Power bi.png
+
